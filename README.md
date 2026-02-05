@@ -258,7 +258,11 @@ Inspired by Asimov's Three Laws of Robotics:
 
 ## Contributing
 
-Contributions welcome! Please read the contribution guidelines before submitting a PR.
+**Your contributions are welcome and encouraged!**
+
+Found a great paper, framework, or tutorial? Please share it! See [CONTRIBUTING.md](CONTRIBUTING.md) for simple instructions.
+
+The easiest way: [open an issue](../../issues/new) with a link and we'll add it.
 
 ## License
 
