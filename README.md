@@ -94,6 +94,7 @@ Inspired by Asimov's Three Laws of Robotics:
 - [HippoRAG](https://arxiv.org/abs/2405.14831) - Hippocampus-inspired long-term memory
 - [GraphReader](https://arxiv.org/abs/2406.14550) - Graph-based agent for long-context abilities
 - [MemGPT](https://arxiv.org/abs/2310.08560) - LLMs as operating systems with memory management
+- [MixUA](https://arxiv.org/abs/2611.10439) - Scoped memory extraction for multi-user, multi-agent interaction
 
 ### Tool Optimisation
 
